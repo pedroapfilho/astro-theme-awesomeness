@@ -17,6 +17,7 @@ const { description, page, posts, title } = Astro.props;
     </header>
     <section aria-label="Posts">
       {posts.map((post) => <PostCard post={post} />)}
+      {posts.length === 0 && <p class="text-muted-foreground">No posts yet.</p>}
     </section>
     {page && <Pagination page={page} />}
     <slot />

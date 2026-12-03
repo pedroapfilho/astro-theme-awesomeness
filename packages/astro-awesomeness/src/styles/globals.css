@@ -90,6 +90,14 @@
 @layer base {
   html {
     scrollbar-gutter: stable;
+    -webkit-tap-highlight-color: transparent;
+  }
+  a,
+  button {
+    touch-action: manipulation;
+  }
+  a:active {
+    opacity: 0.7;
   }
   @media (prefers-reduced-motion: no-preference) {
     html {
@@ -100,6 +108,7 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     line-height: 1.6;
+    overflow-wrap: break-word;
   }
 
   :focus-visible {
@@ -188,8 +197,10 @@
     text-decoration-color: var(--color-border);
     transition: text-decoration-color 0.15s;
   }
-  .prose a:hover {
-    text-decoration-color: var(--color-primary);
+  @media (hover: hover) and (pointer: fine) {
+    .prose a:hover {
+      text-decoration-color: var(--color-primary);
+    }
   }
   .prose blockquote {
     margin: 1.5em 0;
@@ -243,7 +254,9 @@
     border-top: 1px solid var(--color-border);
   }
   .prose table {
-    width: 100%;
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
     border-collapse: collapse;
     margin: 1.5em 0;
   }

@@ -43,6 +43,7 @@ apps/
     astro.config.ts           # registers the integration: identity, layouts, route copy
     src/components/           # demo-owned site layout (header, footer), cards and list/post layouts
     src/content/posts/        # local posts with CMS-shaped frontmatter
+    src/content/worst-case/   # stress posts; `DEMO_DATA=worst-case pnpm --filter demo exec astro build --outDir dist-worst`
     src/data/                 # category-slugs.json
     src/pages/                # the homepage and 404; every content route is injected
 packages/

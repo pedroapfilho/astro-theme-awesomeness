@@ -13,9 +13,9 @@ type Props = ComponentProps<typeof BaseLayout>;
     <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
       <a href="/" class="font-serif text-2xl font-semibold tracking-tight">{config.title}</a>
       <nav aria-label="Main navigation" class="flex items-center gap-5 text-sm">
-        <a href="/posts/" class="text-muted-foreground hover:text-foreground transition-colors">All posts</a>
-        <a href="/rss.xml" class="text-muted-foreground hover:text-foreground transition-colors">RSS</a>
-        <ThemeToggle client:idle />
+        <a href="/posts/" class="text-muted-foreground hover:text-foreground py-1.5 transition-colors">All posts</a>
+        <a href="/rss.xml" class="text-muted-foreground hover:text-foreground py-1.5 transition-colors">RSS</a>
+        <span class="size-8"><ThemeToggle client:idle /></span>
       </nav>
     </div>
   </header>
