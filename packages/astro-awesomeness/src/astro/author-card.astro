@@ -13,15 +13,16 @@ const { author, class: className = "" } = Astro.props;
   {author.photoUrl && (
     <img
       src={author.photoUrl}
-      alt={author.name}
+      alt=""
       width="56"
       height="56"
       loading="lazy"
       decoding="async"
-      class="border-border size-14 shrink-0 rounded-full border object-cover"
+      onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E'"
+      class="border-border bg-muted size-14 shrink-0 rounded-full border object-cover"
     />
   )}
-  <div class="flex flex-col gap-1">
+  <div class="flex min-w-0 flex-col gap-1">
     {author.url ? (
       <a href={author.url} rel="author" class="text-foreground font-semibold hover:underline">
         {author.name}

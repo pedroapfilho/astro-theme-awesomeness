@@ -16,5 +16,5 @@ const category = content.postCategory(post);
   <h2 class="max-w-3xl font-serif text-2xl font-semibold tracking-tight sm:text-3xl">
     <a href={content.postUrl(post)} class="hover:underline underline-offset-4">{post.data.title}</a>
   </h2>
-  <p class="text-muted-foreground mt-3 max-w-2xl text-pretty">{post.data.description}</p>
+  {post.data.description && <p class="text-muted-foreground mt-3 max-w-2xl text-pretty">{post.data.description}</p>}
 </article>

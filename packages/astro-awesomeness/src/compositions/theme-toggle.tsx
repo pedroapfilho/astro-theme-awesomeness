@@ -43,6 +43,15 @@ const subscribePrefersDark = (callback: () => void) => {
   };
 };
 
+const applyWithoutTransitions = (scheme: ResolvedColorScheme) => {
+  const style = document.createElement("style");
+  style.textContent = "*,*::before,*::after{transition:none!important}";
+  document.head.append(style);
+  applyColorScheme(scheme);
+  void document.body.offsetHeight;
+  style.remove();
+};
+
 type Props = {
   ariaLabel?: string;
 };
@@ -64,7 +73,7 @@ const ThemeToggle = ({ ariaLabel = "Dark mode" }: Props) => {
 
   useEffect(() => {
     if (isHydrated) {
-      applyColorScheme(theme);
+      applyWithoutTransitions(theme);
     }
   }, [isHydrated, theme]);
 
