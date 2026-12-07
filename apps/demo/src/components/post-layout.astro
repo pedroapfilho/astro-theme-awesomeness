@@ -24,7 +24,7 @@ const category = content.postCategory(post);
       <header class="border-border mb-10 border-b pb-8">
         <a href={category.href} class="text-muted-foreground text-sm hover:underline">{category.name}</a>
         <h1 class="mt-4 max-w-3xl font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{title}</h1>
-        <p class="text-muted-foreground mt-5 max-w-2xl text-lg text-pretty">{description}</p>
+        {description && <p class="text-muted-foreground mt-5 max-w-2xl text-lg text-pretty">{description}</p>}
         <div class="text-muted-foreground mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 text-sm">
           {author && <AuthorByline author={author} />}
           <FormattedDate date={pubDate} />

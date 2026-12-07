@@ -13,12 +13,13 @@ const { author, class: className = "" } = Astro.props;
   {author.photoUrl && (
     <img
       src={author.photoUrl}
-      alt={author.name}
+      alt=""
       width="28"
       height="28"
       loading="lazy"
       decoding="async"
-      class="border-border size-7 rounded-full border object-cover"
+      onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E'"
+      class="border-border bg-muted size-7 shrink-0 rounded-full border object-cover"
     />
   )}
   {author.url ? (

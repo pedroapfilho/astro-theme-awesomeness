@@ -3,7 +3,10 @@ import { defineCollection } from "astro:content";
 import { postSchema } from "astro-awesomeness/content";
 
 const posts = defineCollection({
-  loader: glob({ base: "./src/content/posts", pattern: "**/*.{md,mdx}" }),
+  loader: glob({
+    base: `./src/content/${process.env.DEMO_DATA ?? "posts"}`,
+    pattern: "**/*.{md,mdx}",
+  }),
   schema: postSchema,
 });
 
