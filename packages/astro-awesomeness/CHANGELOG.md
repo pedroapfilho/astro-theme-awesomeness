@@ -1,5 +1,19 @@
 # astro-awesomeness
 
+## 4.0.1
+
+### Patch Changes
+
+- 2720ea8: Long unbroken words, URLs and emails wrap instead of pushing the page sideways, and a wide prose table scrolls inside its own box. A prose table is now as wide as its content, not the full column.
+
+  Author photos are decorative (`alt=""`), keep their size next to a long name, and show a muted circle when the image fails to load.
+
+  On touch screens the tap highlight is gone, a pressed link dims, taps skip the double-tap delay, the prose link hover no longer sticks, and tag chips are 26px tall.
+
+  Switching theme with `ThemeToggle` changes every colour at once; elements with colour transitions no longer lag behind.
+
+- d8a1912: The button's Tailwind classes are in the order the library base's button uses. The classes are the same, so nothing renders differently.
+
 ## 4.0.0
 
 ### Major Changes
