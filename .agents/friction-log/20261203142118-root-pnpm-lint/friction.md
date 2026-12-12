@@ -1,6 +1,7 @@
 ---
 title: 'Root `pnpm lint` fails when the theme package lint runs while turbo rebuilds its dist'
 severity: 'minor'
+issue: 'pedroapfilho/astro-theme-awesomeness#174'
 ---
 
 ### Expected Behavior
